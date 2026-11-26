@@ -1,0 +1,21 @@
+# Build & test artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+build/
+
+# Arduino IDE / PlatformIO
+.pio/
+.vscode/
+*.autosave
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
